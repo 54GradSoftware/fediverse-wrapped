@@ -54,8 +54,8 @@ importers:
         specifier: ^2.6.0
         version: 2.6.0
       intl-messageformat:
-        specifier: ^12.2.0
-        version: 12.2.0
+        specifier: ^12.2.1
+        version: 12.2.1
       luxon:
         specifier: ^3.7.2
         version: 3.7.2
@@ -74,12 +74,6 @@ importers:
         version: 7.0.2
 
 packages:
-
-  '@adonisjs/ace@14.1.1':
-    resolution: {integrity: sha512-6MP2eZicAP8hd1US1PR2b6hEzWVaNlEbbAxanwDAyTOMW8PysefQam7b59ipbxw4+ADTJsgIyQWVt815W9f6WQ==}
-    engines: {node: '>=24.0.0'}
-    peerDependencies:
-      youch: ^4.1.0-beta.11 || ^4.1.0
 
   '@adonisjs/ace@14.1.2':
     resolution: {integrity: sha512-//n39wyNzxLwOP87M1zqdlEonb/AGYCqUmNhLQLOmYQ45AlkUUL7vblR1jTuTppN4L4KLdKpcXAoHNIYYTzSMg==}
@@ -135,10 +129,6 @@ packages:
         optional: true
       youch:
         optional: true
-
-  '@adonisjs/env@7.1.0':
-    resolution: {integrity: sha512-DXKCDIDoHzjxx9O7HvFYYBGQENmF5ANTUXBGE65ygOcJTtXyrLBISUkjrIQGVAKUmcLPF9WInkXQfxMnfO2VJw==}
-    engines: {node: '>=24.0.0'}
 
   '@adonisjs/env@7.1.1':
     resolution: {integrity: sha512-s+5HMhiKCTHort+i00DZXlwqT4JK6eS0Oj7TBNHQhH2DWxSkB0WIiurKVbwNiIHZan6BaEiabStNbkUlBp5CVw==}
@@ -374,8 +364,8 @@ packages:
     resolution: {integrity: sha512-NOyY4mmXISm63LwrQKGnW4icKdlxkhDVCAYHkcWqT3KpAsHX1zEtUeClur3Gg1ZW6VeIGEuA+YHRTKdIYhEWgw==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@formatjs/fast-memoize@3.1.7':
-    resolution: {integrity: sha512-zXfhLpvA6T7+efdt9JLbBwZ00tT7NsBMDVnDu8rpHeNNv8KfRZAMo2gkG0k9lK/Nzc//3kJ9pImsfuJxk3KhUA==}
+  '@formatjs/fast-memoize@3.1.8':
+    resolution: {integrity: sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA==}
 
   '@formatjs/icu-messageformat-parser@3.5.23':
     resolution: {integrity: sha512-iB1fYfhtSGd8uH9A8b1m01Ujcv6QtQnJasefP3jPApmz72L/zNipzf3BdoinTMd1xuviVChjUJWL60iTwjUQ+w==}
@@ -1007,8 +997,8 @@ packages:
     resolution: {integrity: sha512-Ju0Bz/cEia55xDwUWEa8+olFpCiQoypjnQySseKtmjNrnps3P+xfpUmGr90T7yjlVJmOtybRvPXhKMbHr+fWnw==}
     engines: {node: '>= 0.10'}
 
-  intl-messageformat@12.2.0:
-    resolution: {integrity: sha512-zFzW80iYSSJm4V185g3ItJQ96lBZ2RDO8O8qmRiPAAVKYXJeHfDQN2ITdtLlV+CjSi9Lo7zVW9xGt9CPCx7J6A==}
+  intl-messageformat@12.2.1:
+    resolution: {integrity: sha512-GvlBHj5Blu0ro39QT/QEbX3I23GAYvDh9/B+l33NnXjmYe/UoqFgZjNZoqPa6QdWwAliP/i27y5JeKjFkqlbRA==}
 
   ipaddr.js@1.9.1:
     resolution: {integrity: sha512-0KI/607xoxSToH7GjN1FfSbLoU0+btTicjsQSWQlh/hZykN8KpmMf7uYwPW3R+akZ6R/w18ZlXSHBYXiYUPO3g==}
@@ -1433,19 +1423,6 @@ packages:
 
 snapshots:
 
-  '@adonisjs/ace@14.1.1(youch@4.1.1)':
-    dependencies:
-      '@poppinss/cliui': 6.8.1
-      '@poppinss/hooks': 7.3.1
-      '@poppinss/macroable': 1.1.2
-      '@poppinss/prompts': 3.1.6
-      '@poppinss/utils': 7.1.2
-      fastest-levenshtein: 1.0.16
-      jsonschema: 1.5.0
-      string-width: 8.3.0
-      yargs-parser: 22.0.0
-      youch: 4.1.1
-
   '@adonisjs/ace@14.1.2(youch@4.1.1)':
     dependencies:
       '@poppinss/cliui': 6.8.1
@@ -1490,11 +1467,11 @@ snapshots:
 
   '@adonisjs/core@7.7.0(supports-color@10.2.2)(youch@4.1.1)':
     dependencies:
-      '@adonisjs/ace': 14.1.1(youch@4.1.1)
+      '@adonisjs/ace': 14.1.2(youch@4.1.1)
       '@adonisjs/application': 9.1.1(@adonisjs/config@6.1.0)(@adonisjs/fold@11.1.0)
       '@adonisjs/bodyparser': 11.0.4(@adonisjs/http-server@9.3.1(@adonisjs/application@9.1.1(@adonisjs/config@6.1.0)(@adonisjs/fold@11.1.0))(@adonisjs/events@10.2.0(@adonisjs/application@9.1.1(@adonisjs/config@6.1.0)(@adonisjs/fold@11.1.0))(@adonisjs/fold@11.1.0))(@adonisjs/fold@11.1.0)(@adonisjs/logger@7.1.1)(@boringnode/encryption@1.0.1)(youch@4.1.1))(supports-color@10.2.2)
       '@adonisjs/config': 6.1.0
-      '@adonisjs/env': 7.1.0
+      '@adonisjs/env': 7.1.1
       '@adonisjs/events': 10.2.0(@adonisjs/application@9.1.1(@adonisjs/config@6.1.0)(@adonisjs/fold@11.1.0))(@adonisjs/fold@11.1.0)
       '@adonisjs/fold': 11.1.0
       '@adonisjs/hash': 10.1.1
@@ -1518,12 +1495,6 @@ snapshots:
       youch: 4.1.1
     transitivePeerDependencies:
       - supports-color
-
-  '@adonisjs/env@7.1.0':
-    dependencies:
-      '@poppinss/utils': 7.1.2
-      '@poppinss/validator-lite': 2.1.2
-      split-lines: 3.0.0
 
   '@adonisjs/env@7.1.1':
     dependencies:
@@ -1805,7 +1776,7 @@ snapshots:
       '@opentelemetry/api': 1.9.1
       es-toolkit: 1.46.1
 
-  '@formatjs/fast-memoize@3.1.7': {}
+  '@formatjs/fast-memoize@3.1.8': {}
 
   '@formatjs/icu-messageformat-parser@3.5.23':
     dependencies:
@@ -2268,9 +2239,9 @@ snapshots:
 
   interpret@2.2.0: {}
 
-  intl-messageformat@12.2.0:
+  intl-messageformat@12.2.1:
     dependencies:
-      '@formatjs/fast-memoize': 3.1.7
+      '@formatjs/fast-memoize': 3.1.8
       '@formatjs/icu-messageformat-parser': 3.5.23
 
   ipaddr.js@1.9.1: {}
