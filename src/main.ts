@@ -139,7 +139,7 @@ for (const signalName of ["SIGTERM", "SIGINT"] as const) {
     if (shuttingDown) process.exit(1);
     shuttingDown = true;
     logger.info("{signal} received, shutting down", { signal: signalName });
-    // Deliberately no drain: a six minute job outlasts the grace period anyway.
+    // Deliberately no drain: a job can run up to 45 min, far past any grace period.
     // Boot recovery re-queues it.
     clearInterval(pruneTimer);
     controller.abort();

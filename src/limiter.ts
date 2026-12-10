@@ -11,8 +11,8 @@ const DEFAULT_BURST = 40;
 /** Consecutive hard failures before we stop talking to a host. */
 const CIRCUIT_THRESHOLD = 5;
 const CIRCUIT_COOLDOWN_MS = 10 * 60_000;
-// Longest wait for a turn. A 429 can park a host for 15 min, far past the six minute
-// job budget, so past this the request fails as rate limited and the job retries later.
+// Longest wait for a turn. A 429 can park a host for 15 min; rather than hold the job that
+// long, past this the request fails as rate limited and the job retries later.
 const MAX_WAIT_MS = 60_000;
 
 type HostState = {

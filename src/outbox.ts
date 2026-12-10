@@ -19,10 +19,10 @@ import { decode } from "html-entities";
 import { HostRateLimitedError, statusOf } from "./limiter.ts";
 import type { Account, Post } from "./stats.ts";
 
-/** Stop after this many pages, whatever they contain. 120 x 20 = 2400 posts. */
-export const MAX_PAGES = 200;
-export const MAX_ITEMS = 4000;
-export const TIME_BUDGET_MS = 6 * 60_000;
+/** Stop after this many pages, whatever they contain. 800 x 20 = 16000 posts. */
+export const MAX_PAGES = 800;
+export const MAX_ITEMS = 16000;
+export const TIME_BUDGET_MS = 45 * 60_000;
 /** Consecutive pages with nothing usable before we give up on the collection. */
 const MAX_EMPTY_PAGES = 5;
 // Stale items tolerated past the cutoff: pinned and edited posts arrive out of order.
@@ -250,7 +250,10 @@ export async function openOutbox(
   // Root AND first page must load with the chosen loader: Akkoma 3.20 serves the root
   // unsigned but answers an unsigned `?page=true` with an empty non-page.
   const attempt = async (loader: DocumentLoader) => {
-    const outbox = await actor.getOutbox({ documentLoader: loader, contextLoader });
+    const outbox = await actor.getOutbox({
+      documentLoader: loader,
+      contextLoader,
+    });
     if (outbox == null) return null;
     // An off-origin first page is left unfetched; walkOutbox refuses it.
     if (outbox.firstId != null && sameOriginHttps(outbox.firstId, origin)) {
@@ -466,7 +469,10 @@ async function fetchPage(
   });
   // getNext()'s own rules: a page only speaks for the origin that served it, so a redirect
   // cannot claim the actor's origin in its id. Thrown as a TypeError, i.e. outboxUnreadable.
-  if (!(page instanceof CollectionPage) || page.id?.origin !== servedFrom.origin) {
+  if (
+    !(page instanceof CollectionPage) ||
+    page.id?.origin !== servedFrom.origin
+  ) {
     throw new TypeError(`not a page served by its own origin: ${id.href}`);
   }
   return page;
