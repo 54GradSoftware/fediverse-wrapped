@@ -60,8 +60,8 @@ importers:
         specifier: ^3.7.2
         version: 3.7.2
       srvx:
-        specifier: ^1.0.8
-        version: 1.0.8
+        specifier: ^1.0.9
+        version: 1.0.9
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.10
@@ -1262,8 +1262,8 @@ packages:
     resolution: {integrity: sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==}
     engines: {node: '>= 10.x'}
 
-  srvx@1.0.8:
-    resolution: {integrity: sha512-ngFS/J6St4PJfHRHGjr78xkPPtbyXtdMOLNE4x/XZunEK3OhV7aGUWMHf9WTUEy6wm1U0W4okkd82ZFFWRVQTw==}
+  srvx@1.0.9:
+    resolution: {integrity: sha512-F3Wi32GRJltb2BV7lhLlja8ppkQAFjFLWDCyDvQsRv2kmirPZv92Zju5llHtpN8hroj+9DFkY+5vyHc6lnHMDQ==}
     engines: {node: '>=20.16.0'}
     hasBin: true
 
@@ -2474,7 +2474,7 @@ snapshots:
 
   split2@4.2.0: {}
 
-  srvx@1.0.8: {}
+  srvx@1.0.9: {}
 
   statuses@2.0.2: {}
 
