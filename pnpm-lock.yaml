@@ -51,8 +51,8 @@ importers:
         specifier: ^13.2.0
         version: 13.2.0
       html-entities:
-        specifier: ^2.6.0
-        version: 2.6.0
+        specifier: ^2.6.1
+        version: 2.6.1
       intl-messageformat:
         specifier: ^12.2.1
         version: 12.2.1
@@ -963,8 +963,8 @@ packages:
     resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
     engines: {node: '>=16.9.0'}
 
-  html-entities@2.6.0:
-    resolution: {integrity: sha512-kig+rMn/QOVRvr7c86gQ8lWXq+Hkv6CbAH1hLu+RG338StTpE8Z0b44SDVaqVu7HGKf27frdmUYEs9hTUX/cLQ==}
+  html-entities@2.6.1:
+    resolution: {integrity: sha512-mmxyZh6DfbtWaS80qiA4FmM74U9SxM72m/MYy27Dz4B/VL2vQ+vIf732aolGGUAlkFlz+yG5YGueGwObLRI06w==}
 
   http-errors@2.0.1:
     resolution: {integrity: sha512-4FbRdAX+bSdmo4AUFuS0WNiPz8NgFt+r8ThgNWmlrjQjt1Q7ZR9+zTlce2859x4KSXrwIsaeTqDoKQmtP8pLmQ==}
@@ -1683,7 +1683,7 @@ snapshots:
       '@js-temporal/polyfill': 0.5.1
       '@logtape/logtape': 2.4.3
       hono: 4.13.24
-      html-entities: 2.6.0
+      html-entities: 2.6.1
       markdown-it: 14.3.3
       mime-db: 1.54.0
       url-template: 3.1.1
@@ -2203,7 +2203,7 @@ snapshots:
 
   hono@4.13.24: {}
 
-  html-entities@2.6.0: {}
+  html-entities@2.6.1: {}
 
   http-errors@2.0.1:
     dependencies:
